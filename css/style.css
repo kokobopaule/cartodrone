@@ -1,0 +1,100 @@
+/* =========================================================
+   CartoDrone — feuille de style (À ÉCRIRE)
+   Une seule feuille pour toutes les pages.
+
+   Règle du brief : aucun framework ni bibliothèque CSS
+   (pas de Bootstrap, Tailwind, Bulma…).
+
+   Conseils :
+   - partez de VOTRE maquette : couleurs, polices, espacements ;
+   - déclarez votre charte graphique en variables dans :root
+     (--couleur-principale, --police-titres…) et réutilisez-les ;
+   - écrivez d'abord pour le téléphone (mobile first), puis ajoutez
+     vos points de rupture dans la section RESPONSIVE
+     avec @media (min-width: …) ;
+   - respectez « réduire les animations » (prefers-reduced-motion) ;
+   - les classes ajoutées par le JavaScript (.ouvert, .actif…)
+     sont listées ici, en commentaire, pour s'y retrouver.
+   ========================================================= */
+
+/* ===== VARIABLES : charte graphique ===== */
+
+
+/* ===== BASE ===== */
+
+
+/* ===== EN-TÊTE ET MENU ===== */
+.logo{
+display: flex;
+gap: 5px;
+align-items: center;
+}
+
+.fond{
+  position: absolute; /*surperposent les images*/
+  background-size: cover; /* l'image couvre tout l'espace sans être déformée*/
+  background-position: center;/* l'image est centrée*/
+  opacity: 0; /* l'image est invisible au départ et c'est l'animation qui l'affiche*/
+  animation: fondu 18s infinite;/* lance l'animation et va tourner en boucle*/
+  inset : 0; /* remplit toute la section ( haut , bas , gauche ,  droite = 0)*/
+  
+}
+
+.image{
+  position : relative; /* sert de repère aux images en position absolute*/
+  height:100svh;/* Hauteur de l'ecran adaptée aux téléphone*/
+  overflow : hidden;/* sert de repère aux images en posit*/
+}
+@keyframes fondu{
+  0%{ opacity:0;} /*image invisible au debut*/
+  8%{opacity: 1;}/* l'image apparaît en douceur*/
+  33%{opacity: 1;}/*l'image reste visible*/
+  41%{opacity: 0;}/*l'image disparaît pendant que la suivante apparaît*/
+}
+.f1{ background-image: url("../images/drone.jpg"); animation-delay: 0s ;}
+.f2{background-image: url("../images/fruit.avif"); animation-delay: 4s ;}
+.f3{background-image: url("../images/verdure.jpg"); animation-delay: 8s ;}
+
+
+.menu ul{
+  display: flex;
+  gap: 60px;/*epsace entre le logo et l'ecriture*/
+  margin : 0; /*espace à l'extérieur d'un élément*/
+  padding : 0; /*espace entre le contenu et la bordure*/
+  justify-content: center; /*centrer les éléments*/
+  margin-left: 150px;/*espace  gauche à l'extérieur d'un élément*/
+ }
+ .menu a{ /*mofication du texte*/
+   text-decoration: none;/*enlève les soulignement du texte*/
+   color: white;/*Couleur du texte*/
+ }
+ @keyframes apparition{ /*permet de definir les étapes qui composent la séquance d'une animation css*/
+  from {transform: translateY(-200px);}
+   to { transform: translateY(300px);}
+}
+.image h1 {
+ animation: apparition 2s ease-out 0.2s forwards;
+ padding-left: 100px;
+ color: white;
+}
+
+@keyframes effet {/*permet de definir les étapes qui composent la séquance d'une animation css*/
+  from {transform: translateY(-200px);}
+   to { transform: translateY(100px);}
+}
+.image h2 {
+ animation: effet 1s ease-out 0.2s forwards;
+ padding-left:1000px ;
+ color : black;
+}
+
+/* ===== CONTENU ===== */
+
+
+/* ===== FORMULAIRES ===== */
+
+
+/* ===== PIED DE PAGE ===== */
+
+
+/* ===== RESPONSIVE ===== */
