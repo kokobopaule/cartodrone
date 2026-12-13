@@ -28,6 +28,7 @@
 display: flex;
 gap: 5px;
 align-items: center;
+background-color: rgba(9, 92, 9, 0.768)
 }
 
 .fond{
@@ -48,8 +49,8 @@ align-items: center;
 @keyframes fondu{
   0%{ opacity:0;} /*image invisible au debut*/
   8%{opacity: 1;}/* l'image apparaît en douceur*/
-  33%{opacity: 1;}/*l'image reste visible*/
-  41%{opacity: 0;}/*l'image disparaît pendant que la suivante apparaît*/
+  33%{opacity:1;}/*l'image reste visible*/
+  41%{opacity:0;}/*l'image disparaît pendant que la suivante apparaît*/
 }
 .f1{ background-image: url("../images/drone.jpg"); animation-delay: 0s ;}
 .f2{background-image: url("../images/fruit.avif"); animation-delay: 4s ;}
@@ -67,6 +68,7 @@ align-items: center;
  .menu a{ /*mofication du texte*/
    text-decoration: none;/*enlève les soulignement du texte*/
    color: white;/*Couleur du texte*/
+   text-size-adjust: 100px;
  }
  @keyframes apparition{ /*permet de definir les étapes qui composent la séquance d'une animation css*/
   from {transform: translateY(-200px);}
@@ -78,20 +80,43 @@ align-items: center;
  color: white;
 }
 
-@keyframes effet {/*permet de definir les étapes qui composent la séquance d'une animation css*/
-  from {transform: translateY(-200px);}
-   to { transform: translateY(100px);}
-}
-.image h2 {
- animation: effet 1s ease-out 0.2s forwards;
- padding-left:1000px ;
- color : black;
-}
 
 /* ===== CONTENU ===== */
+.barre{
+display: flex;
+gap: 70px;
+justify-content: center;
+}
+.cart{
+  color : black;
+}
+
+.logo2{
+display: flex;
+gap: 5px;
+align-items: center;
+background-color: black;
+border-radius: 30px;
+}
+
+.fond1{
+  background-image: url("../images/fond.jpg");
+}
 
 
 /* ===== FORMULAIRES ===== */
+.contact{
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  background-color: ;
+}
+.contact input{
+  padding: 0.4rem;
+  margin-right: 0.5rem;
+  font: inherit;
+}
+
 
 
 /* ===== PIED DE PAGE ===== */

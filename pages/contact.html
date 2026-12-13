@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
+<body class="contact">
   <header>
     <a href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
@@ -26,7 +26,27 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+    
+
+<form class="contact" id="formulaire-contact" action="envoyer-formulaire"  method="post">
+      <h2>Contact</h2>
+
+ <label for="nom"> Nom </label> 
+    <input type="text" id="nom" name="nom" required>
+  
+<label for="E-mail">  E-mail</label> 
+    <input type="text" id="E-mail" name="E-mail" required>
+
+<label for="objet-demande">Objet de la demande</label> 
+    <input type="text" id="objet-demande" name="objet-demande" required>
+
+<label for="culture-concernée">Culture concernée</label> 
+    <input type="text" id="culture-concernée" name="culture-concernée" required>
+
+<button type="submit" class="bouton">soumettre</button>
+        <p class="confirmation" id="confirmation" aria-live="polite"></p>
+</form>        
+
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,

@@ -20,10 +20,11 @@
 
 // ===== Déclaration des constantes =====
 const logo = document.querySelector("#logo");
+const formulaireContact = document.querySelector("#formulaire-contact");
+const champNom = document.querySelector("#nom");
+const confirmation = document.querySelector("#confirmation");
 
 // ===== Page d'acceuil =====
-document.getElementById("logo").style.backgroundColor ="#2A2A30";
-document.querySelector(".menu").style.backgroundColor ="#2A2A30";
 document.getElementById("logo").style.color= "#f5f5f5";
 
 // ===== MENU =====
@@ -33,3 +34,9 @@ document.getElementById("logo").style.color= "#f5f5f5";
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+formulaireContact.addEventListener("submit" , function( evenement){
+    evenement.preventDefault();
+   let nom = champNom.value.trim();
+   confirmation.textContent = ` Merci de nous avoir contacté  ${nom}! un expert vous répondra bientôt.`
+   formulaireContact.reset();
+})

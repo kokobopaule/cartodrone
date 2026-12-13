@@ -9,11 +9,18 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
+<body class="fond1">
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
+    <div class="logo2"  id="logo">
+      <img src="../images/logo.svg" alt="logo" width="150" height="150">
+    
+
+      <h2><b>Carto</b></h2>
+      <h4>Drone</h4> 
+    
+
+    <nav class="menu" aria-label="Menu principal">
+      <ul class="barre">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -23,10 +30,62 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+  <main class="cart">
+
+    <!--Explication de  comment la parcelle a été cartographiée avec un drone et un GPS :
+      planification de la mission, collecte, traitement, carte obtenue et surface.
+      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
+      Le détail complet va dans docs/rapport-cartographie.md.-->
+    
+
+<h1>Cartographie de la parcelle par drone</h1>
+
+<h2><b><u>Planfication de la mission</u></b></h2>
+
+<div>
+
+<h3>On trace la parcelle dans l'application de vol (Dji ifly), tu règle l'altitude et le chevauchement
+  des photos et tu poses les cibles.</h3>
+
+   <video controls width="400" height="200">
+    <source src="../videos/planification.mp4" type="video/mp4">
+   </video>
+
+</div>
+
+<h2><b><u>Collectes</u></b></h2>
+
+<div>
+<h3>Le drone suit son plan de vol seul et prend des centaines de photos.
+  Le GPS donne la position de chaque photo.</h3>
+  <video controls width="400" height="200">
+    <source src="../videos/collecte.mp4" type="video/mp4">
+  </video>
+</div>
+
+<h2><b><u>Traitement</u></b></h2>
+
+<div>
+<h3> Un logiciel de photogrammétrie (Garmin baseCamp , google earth , QGIS)
+  assemble les photos et les ajustes avec les cibles.</h3>
+  <video controls width="400" height="200">
+    <source src="../videos/traitement.mp4" type="video/mp4">
+  </video>
+</div>
+
+<h2><b><u>Carte obtenue et surface</u></b></h2>
+
+<div>
+<h3>Tu obtiens une orthomosaique , c'est-a-dire une photo de la parcelle sans déformation et mesurable.
+  Tu peux aussi avoir un modèle de relief.</h3>
+  <video controls width="400" height="200">
+    <source src="../videos/carte.mp4" type="video/mp4">
+  </video>
+</div>  
+
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
