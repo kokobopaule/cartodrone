@@ -27,6 +27,9 @@ const confirmation = document.querySelector("#confirmation");
 // ===== Page d'acceuil =====
 document.getElementById("logo").style.color= "#f5f5f5";
 
+
+
+ 
 // ===== MENU =====
 
 

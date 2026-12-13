@@ -28,7 +28,7 @@
 display: flex;
 gap: 5px;
 align-items: center;
-background-color: rgba(9, 92, 9, 0.768)
+
 }
 
 .fond{
@@ -47,13 +47,13 @@ background-color: rgba(9, 92, 9, 0.768)
   overflow : hidden;/* sert de repère aux images en posit*/
 }
 @keyframes fondu{
-  0%{ opacity:0;} /*image invisible au debut*/
-  8%{opacity: 1;}/* l'image apparaît en douceur*/
-  33%{opacity:1;}/*l'image reste visible*/
-  41%{opacity:0;}/*l'image disparaît pendant que la suivante apparaît*/
+  0% { opacity:0;} /*image invisible au debut*/
+  38%{opacity: 1;}/* l'image apparaît en douceur*/
+  71% {opacity:1;}/*l'image reste visible*/
+  100%{opacity:0;}/*l'image disparaît pendant que la suivante apparaît*/
 }
-.f1{ background-image: url("../images/drone.jpg"); animation-delay: 0s ;}
-.f2{background-image: url("../images/fruit.avif"); animation-delay: 4s ;}
+.f1{ background-image: url("../images/drone.jpg"); animation-delay: 0s ; }
+.f2{background-image: url("../images/fruit.avif"); animation-delay: 4s ; }
 .f3{background-image: url("../images/verdure.jpg"); animation-delay: 8s ;}
 
 
@@ -76,8 +76,8 @@ background-color: rgba(9, 92, 9, 0.768)
 }
 .image h1 {
  animation: apparition 2s ease-out 0.2s forwards;
- padding-left: 100px;
- color: white;
+ padding-left: 100px;/*espace gauche entre le contenu et la bordure*/
+ color: white;/*couleur du texte*/
 }
 
 
@@ -88,15 +88,15 @@ gap: 70px;
 justify-content: center;
 }
 .cart{
-  color : black;
+  color : black;/*couleur du texte*/
 }
 
 .logo2{
 display: flex;
 gap: 5px;
 align-items: center;
-background-color: black;
-border-radius: 30px;
+background-color: black;/*couleur de fond*/
+border-radius: 30px;/*bordure arrondi*/
 }
 
 .fond1{
@@ -116,6 +116,21 @@ border-radius: 30px;
   margin-right: 0.5rem;
   font: inherit;
 }
+
+.f1 , .f2 , .f3{
+  animation: fondu 0s 4s 8s infinite;
+}
+@keyframes couleurEntete{ /*les couleurs de l'entête*/
+  0%{background-color:#f9844a }
+  38%{background-color: rgba(2, 19, 45, 0.768)}
+  71%{ background-color: #16db93 }
+  100%{ background-color: rgba(2, 19, 45, 0.768) ;}
+}
+
+.logo{
+  animation: couleurEntete 12s infinite
+}
+
 
 
 
