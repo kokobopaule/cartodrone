@@ -30,8 +30,8 @@
 @keyframes couleurEntete{ /*les couleurs de l'entête*/
   0%{background-color:#f9844a }
   38%{background-color: rgba(2, 19, 45, 0.768)}
-  71%{ background-color: #16db93 }
-  100%{ background-color: rgba(2, 19, 45, 0.768) ;}
+  71%{background-color: #16db93 }
+  100%{background-color: rgba(2, 19, 45, 0.768) ;}
 }
 
 .logo{
@@ -149,7 +149,29 @@ justify-content: center;
 .terrain img, video{
   border-radius: 70px;
 }
+ 
+/*===== Quatrième page (analyse) =====*/
+.logo5{
+display: flex;
+gap: 5px;
+align-items: center;
+background-color: rgb(80, 76, 76);
+box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
+}
+.analyse a{
+  color : white;
+  text-decoration: none;
+}
+.analyseA{
+display: flex;
+gap: 90px;
+justify-content: center;
+}
 
+.analyseB{
+  background-image: url("../images/labo.jpg");/* l'image en arrière plan*/
+  background-size: 100%;/* definit la taille de l'image en arrière plan*/
+}
 
 
 
@@ -158,7 +180,8 @@ justify-content: center;
   display: block;
   margin-bottom: 0.25rem;
   font-weight: 600;
-  background-image: url("../images/contact.avif") ;
+  background-image: url("../images/contact.avif");
+  background-size: 50% ; /* definit la taille de l'image en arrière plan*/
 
 }
 .contact input{
@@ -182,8 +205,8 @@ background-color: rgb(3, 80, 97);/*couleur de fond*/
 box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 }
 .contact a{
-  color : white;
-  text-decoration: none;
+  color : white;/*couleur du texte*/
+  text-decoration: none;/*enlève les soulignement du texte*/
   }
 
 
