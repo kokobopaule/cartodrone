@@ -24,6 +24,20 @@
 
 
 /* ===== EN-TÊTE ET MENU ===== */
+.f1 , .f2 , .f3{
+  animation: fondu 0s 4s 8s infinite;
+}
+@keyframes couleurEntete{ /*les couleurs de l'entête*/
+  0%{background-color:#f9844a }
+  38%{background-color: rgba(2, 19, 45, 0.768)}
+  71%{ background-color: #16db93 }
+  100%{ background-color: rgba(2, 19, 45, 0.768) ;}
+}
+
+.logo{
+  animation: couleurEntete 12s infinite
+}
+
 .logo{
 display: flex;
 gap: 5px;
@@ -83,6 +97,7 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 
 
 /* ===== CONTENU ===== */
+/*===== Deuxième page (cartographie) =====*/
 .barre{
 display: flex;
 gap: 70px;
@@ -104,19 +119,39 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
   background-image: url("../images/fond.jpg");
 }
 
-.f1 , .f2 , .f3{
-  animation: fondu 0s 4s 8s infinite;
+/*===== troisième page ( fosse) =====*/
+
+.logo4{
+display: flex;
+gap: 5px;
+align-items: center;
+background-color: rgba(91, 3, 3, 0.897);
+box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 }
-@keyframes couleurEntete{ /*les couleurs de l'entête*/
-  0%{background-color:#f9844a }
-  38%{background-color: rgba(2, 19, 45, 0.768)}
-  71%{ background-color: #16db93 }
-  100%{ background-color: rgba(2, 19, 45, 0.768) ;}
+.fosse a{
+  color : white;
+  text-decoration: none;
+}
+.fosseA{
+display: flex;
+gap: 90px;
+justify-content: center;
+}
+.fosseB{
+  background-image: url("../images/fosse.avif");
+}
+.texte h2{
+  color: white;
+}
+.texte h1{
+  color: white;
+}
+.terrain img, video{
+  border-radius: 70px;
 }
 
-.logo{
-  animation: couleurEntete 12s infinite
-}
+
+
 
 /* ===== FORMULAIRES ===== */
 .contact{

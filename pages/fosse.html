@@ -9,11 +9,17 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
+<body class="fosseB">
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
+    <div class="logo4"  id="logo">
+      <img src="../images/logo.svg" alt="logo" width="150" height="150">
+    
+    
+      <h2><b>Carto</b></h2>
+      <h4>Drone</h4> 
+    
+    <nav class="fosse" aria-label="Menu principal">
+      <ul class="fosseA">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
@@ -23,9 +29,10 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="texte">
     <h1>La fosse pédologique</h1>
 
     <!-- TODO :
@@ -34,10 +41,28 @@
       votre capsule vidéo et au moins un lien vers une ressource web fiable.
       Le détail complet va dans docs/rapport-fosse.md.
     -->
+      <h2>Pour réaliser une fosse pédologique, on creuse avec les dimensions suivants :<br>
+        Largeur = 1m<br>
+        Longueur = 1m <br>
+        Profondeur = 1m20 <br>
+        Les horizons observée sur terrain sont : <br>
+        Texture = limon, sable , argile <br>
+        Couleur = orange-rougéâtre , jaune-rougéâtre<br>
+        Structure = grumeleux , massive , particulaire, polyédrique
+      </h2> 
+
+       <div class="terrain">
+      <img src="../images/terrainFosse.jpg" alt="photo de la fosse" width="300" height="400">
+      
+      <video controls width="300" height="400"> 
+        <source src="../videos/structure.mp4" type="video/mp4">
+      </video>
+      <img src="../images/couleur.jpg" alt="couleur de la terre" width="400" height="400">
+      </div>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · KOKOBO PAULE <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Kokobo Paule <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
 </html>
