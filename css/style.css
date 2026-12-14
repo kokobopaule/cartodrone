@@ -124,6 +124,7 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
   margin-bottom: 0.25rem;
   font-weight: 600;
   background-image: url("../images/contact.avif") ;
+
 }
 .contact input{
   padding: 0.4rem;
@@ -148,18 +149,9 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 .contact a{
   color : white;
   text-decoration: none;
-  
-}
+  }
 
-.form label{
-  display : flex;
-  flex-direction: column;
-  gap: 12px;
-}
 
-.form input{
-  box-sizing: border-box;
- }
 
 
 
