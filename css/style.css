@@ -112,11 +112,13 @@ display: flex;
 gap: 5px;
 align-items: center;
 background-color: black;/*couleur de fond*/
-box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 }
 
 .fond1{
   background-image: url("../images/fond.jpg");
+}
+.lien a{
+  color: white;
 }
 
 /*===== troisième page ( fosse) =====*/
@@ -172,6 +174,35 @@ justify-content: center;
   background-image: url("../images/labo.jpg");/* l'image en arrière plan*/
   background-size: 100%;/* definit la taille de l'image en arrière plan*/
 }
+.resultat{
+  color: white;
+}
+
+/*===== cinquième page ===== */
+
+
+/*===== sixième page (a-propos) =====*/
+.logo7{
+display: flex;
+gap: 5px;
+align-items: center;
+background-color: rgba(6, 80, 2, 0.897);
+box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
+}
+
+.propos a{
+  color : white;
+  text-decoration: none;
+}
+.proposA{
+display: flex;
+gap: 90px;
+justify-content: center;
+}
+.proB{
+   background-image: url("../images/propos.avif");/* l'image en arrière plan*/
+   background-size: 100%;/* definit la taille de l'image en arrière plan*/
+}
 
 
 
@@ -188,6 +219,7 @@ justify-content: center;
   padding: 0.4rem;
   margin-right: 0.5rem;
   font: inherit;
+  
 }
 .contact ul{
    display: flex;
@@ -196,6 +228,7 @@ justify-content: center;
   padding : 0; /*espace entre le contenu et la bordure*/
   justify-content: center; /*centrer les éléments*/
   margin-left: 150px;/*espace  gauche à l'extérieur d'un élément*/
+  
 }
 .logo3{
 display: flex;
