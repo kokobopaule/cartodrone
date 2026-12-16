@@ -17,16 +17,16 @@
 // = 10 000 m² × profondeur (m) × densité apparente (t/m³).
 // Détaillez votre calcul dans docs/rapport-fosse.md.
 const analyseSol = {
-  parcelle: null,          // texte : nom ou lieu de la parcelle
-  surfaceHa: null,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
-  profondeurCm: null,      // nombre : épaisseur de sol analysée, en centimètres (cm)
-  densiteApparente: null,  // nombre : densité apparente du sol, en t/m³
-  ph: null,                // nombre : pH eau
-  azote: null,             // nombre : azote disponible, en kg N/ha
-  phosphore: null,         // nombre : phosphore assimilable, en kg P2O5/ha
-  potassium: null,         // nombre : potassium échangeable, en kg K2O/ha
-  matiereOrganique: null,  // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: null            // texte : une des textures de la liste ci-dessous
+  parcelle: A2,          // texte : nom ou lieu de la parcelle
+  surfaceHa: 0.8,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
+  profondeurCm: 1.20,      // nombre : épaisseur de sol analysée, en centimètres (cm)
+  densiteApparente: 2,  // nombre : densité apparente du sol, en t/m³
+  ph: 6,                // nombre : pH eau
+  azote: 8,             // nombre : azote disponible, en kg N/ha
+  phosphore: 8,         // nombre : phosphore assimilable, en kg P2O5/ha
+  potassium: 6,         // nombre : potassium échangeable, en kg K2O/ha
+  matiereOrganique: 15,    // nombre : matière organique, en % (environ carbone organique × 1,72)
+  texture: Sablo-limoneuse, // texte : une des textures de la liste ci-dessous
 };
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans

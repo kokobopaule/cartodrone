@@ -180,6 +180,27 @@ justify-content: center;
 
 /*===== cinquième page ===== */
 
+.logo6{
+display: flex;
+gap: 5px;
+align-items: center;
+background-color: rgba(45, 54, 80, 0.897);
+box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
+}
+.recom a{
+  color : white;
+  text-decoration: none;
+}
+.recomA{
+  background-image: url("../images/recom.avif");/* l'image en arrière plan*/
+   background-size: 100%;/* definit la taille de l'image en arrière plan*/
+}
+.recomB{
+display: flex;
+gap: 90px;
+justify-content: center;
+}
+
 
 /*===== sixième page (a-propos) =====*/
 .logo7{
@@ -202,8 +223,9 @@ justify-content: center;
 .proB{
    background-image: url("../images/propos.avif");/* l'image en arrière plan*/
    background-size: 100%;/* definit la taille de l'image en arrière plan*/
+}.couleur{
+  color: white;
 }
-
 
 
 /* ===== FORMULAIRES ===== */
