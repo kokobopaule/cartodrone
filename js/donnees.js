@@ -53,7 +53,60 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-
+]
   // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
   // N'oubliez pas la virgule entre deux objets du tableau.
-];
+[
+  { 
+    id: "banane",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "banane",                     // texte : nom affiché
+    nomScientifique: "Musa spp.",     // texte
+    rendementVise: 30,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 7.0,                      // nombre : pH maximal toléré
+    azote: 150,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 40,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 70,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 3,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse"], // textures favorables
+    aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
+  }
+]
+
+[
+  { 
+    id: "manioc",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "manioc",                     // texte : nom affiché
+    nomScientifique: "Manihot esculenta",     // texte
+    rendementVise: 10.9,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 4,                      // nombre : pH minimal toléré
+    phMax: 7.5,                      // nombre : pH maximal toléré
+    azote: 60,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 30,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 100,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 3,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse"], // textures favorables
+    aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
+  }
+]
+
+[
+  { 
+    id: "igname",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "igname",                     // texte : nom affiché
+    nomScientifique: "Dioscorea spp.",     // texte
+    rendementVise: 15,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 7.0,                      // nombre : pH maximal toléré
+    azote: 80,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 30,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 100,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 2.5,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse"], // textures favorables
+    aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
+  }
+]
+

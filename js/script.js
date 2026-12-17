@@ -23,6 +23,7 @@ const logo = document.querySelector("#logo");
 const formulaireContact = document.querySelector("#formulaire-contact");
 const champNom = document.querySelector("#nom");
 const confirmation = document.querySelector("#confirmation");
+const descriptionSuggestion = document.querySelector("#description-suggestion");
 
 // ===== Page d'acceuil =====
 document.getElementById("logo").style.color= "#f5f5f5";
@@ -34,11 +35,19 @@ document.getElementById("logo").style.color= "#f5f5f5";
 
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
+function afficherSuggestion(evenement){
+    descriptionSuggestion.textContent = evenement.currentTarget.dataset.description ;
 
+}
+
+boutonsSuggestions.forEach((bouton) =>{
+    bouton.addEventListener ( "mouseover" , afficherSuggestion);
+    bouton.addEventListener ( "focus" , afficherSuggestion);
+});
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
 formulaireContact.addEventListener("submit" , function( evenement){
-    evenement.preventDefault();
+   evenement.preventDefault();
    let nom = champNom.value.trim();
    confirmation.textContent = ` Merci de nous avoir contacté  ${nom}! un expert vous répondra bientôt.`
    formulaireContact.reset();

@@ -21,6 +21,11 @@
 
 
 /* ===== BASE ===== */
+body{
+ font-family: "Belanosima", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
 
 
 /* ===== EN-TÊTE ET MENU ===== */
@@ -84,6 +89,7 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
    color: white;/*Couleur du texte*/
    text-size-adjust: 100px;
    box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
+   
  }
  @keyframes apparition{ /*permet de definir les étapes qui composent la séquance d'une animation css*/
   from {transform: translateY(-200px);}
@@ -187,6 +193,9 @@ align-items: center;
 background-color: rgba(45, 54, 80, 0.897);
 box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 }
+.sug{
+  color: white;
+}
 .recom a{
   color : white;
   text-decoration: none;
@@ -200,7 +209,35 @@ display: flex;
 gap: 90px;
 justify-content: center;
 }
+.suggestions{
+  display: flex;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+  color: white;
+  align-items: center;
+}
 
+.sujet{
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  background-color: var(--vert-clair);
+  border: 2px solid var(--vert);
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.sujet:hover,
+.sujet:focus-visible {
+  background-color: black;
+  color: white;;
+}
+
+.description-suggestion {
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 5px solid ;
+}
 
 /*===== sixième page (a-propos) =====*/
 .logo7{
