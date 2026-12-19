@@ -20,12 +20,7 @@
 /* ===== VARIABLES : charte graphique ===== */
 
 
-/* ===== BASE ===== */
-body{
- font-family: "Belanosima", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
+
 
 
 /* ===== EN-TÊTE ET MENU ===== */
@@ -218,7 +213,7 @@ justify-content: center;
   align-items: center;
 }
 
-.sujet{
+.gestion{
   padding: 0.4rem 0.9rem;
   font: inherit;
   background-color: var(--vert-clair);
@@ -227,16 +222,22 @@ justify-content: center;
   cursor: pointer;
 }
 
-.sujet:hover,
-.sujet:focus-visible {
-  background-color: black;
-  color: white;;
+.gestion:hover,
+.gestion:focus-visible {
+  background-color: rgb(138, 138, 227);
+  color:white;
+}
+.suggestions p{
+  color: white;
 }
 
 .description-suggestion {
   min-height: 3rem;
   padding: 0.5rem 0.75rem;
   border-left: 5px solid ;
+}
+.piedRecom{
+  color: white;
 }
 
 /*===== sixième page (a-propos) =====*/
@@ -267,27 +268,25 @@ justify-content: center;
 
 /* ===== FORMULAIRES ===== */
 .contact{
-  display: block;
   margin-bottom: 0.25rem;
   font-weight: 600;
   background-image: url("../images/contact.avif");
-  background-size: 50% ; /* definit la taille de l'image en arrière plan*/
-
+  background-size: 25% ; /* definit la taille de l'image en arrière plan*/
 }
 .contact input{
   padding: 0.4rem;
   margin-right: 0.5rem;
   font: inherit;
-  
+  display : flex;
+  align-items: center;
 }
 .contact ul{
-   display: flex;
+  display: flex;
   gap: 60px;/*epsace entre le logo et l'ecriture*/
   margin : 0; /*espace à l'extérieur d'un élément*/
   padding : 0; /*espace entre le contenu et la bordure*/
   justify-content: center; /*centrer les éléments*/
   margin-left: 150px;/*espace  gauche à l'extérieur d'un élément*/
-  
 }
 .logo3{
 display: flex;
@@ -309,3 +308,22 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 
 
 /* ===== RESPONSIVE ===== */
+@media(width <= 575px){
+body{flex-direction: column;}  
+.logo{flex-direction: column;}
+.fond1{flex-direction: column;}
+.logo2{flex-direction: column;}
+.fosseB{flex-direction: column;}
+.logo4{flex-direction: column;}
+.analyseB{flex-direction: column;}
+.logo5{flex-direction: column;}
+.recomA{flex-direction: column;}
+.logo6{flex-direction: column;}
+.proB{flex-direction: column;}
+.logo7{flex-direction: column;}
+.contact{flex-direction:column;}
+.logo3{flex-direction: column;}
+video,img{flex-direction: column;}
+footer{flex-direction: column;}
+
+}

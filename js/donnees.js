@@ -16,8 +16,9 @@
 // fait partie du travail (MATH6). Piste : masse de terre d'un hectare (en t)
 // = 10 000 m² × profondeur (m) × densité apparente (t/m³).
 // Détaillez votre calcul dans docs/rapport-fosse.md.
-const analyseSol = {
-  parcelle: A2,          // texte : nom ou lieu de la parcelle
+const analyseSol = [
+{
+  parcelle: 'digitalFarmingSchool',          // texte : nom ou lieu de la parcelle
   surfaceHa: 0.8,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
   profondeurCm: 1.20,      // nombre : épaisseur de sol analysée, en centimètres (cm)
   densiteApparente: 2,  // nombre : densité apparente du sol, en t/m³
@@ -26,8 +27,9 @@ const analyseSol = {
   phosphore: 8,         // nombre : phosphore assimilable, en kg P2O5/ha
   potassium: 6,         // nombre : potassium échangeable, en kg K2O/ha
   matiereOrganique: 15,    // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: Sablo-limoneuse, // texte : une des textures de la liste ci-dessous
-};
+  texture: 'Sablo-limoneuse', // texte : une des textures de la liste ci-dessous
+}
+];
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans
 // analyseSol comme dans besoinsCultures, sinon la comparaison échouera.
@@ -53,7 +55,7 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-]
+];
   // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
   // N'oubliez pas la virgule entre deux objets du tableau.
 [
@@ -72,7 +74,7 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-]
+];
 
 [
   { 
@@ -90,7 +92,7 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-]
+];
 
 [
   { 
@@ -108,7 +110,7 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-]
+];
 
 [
   { 
@@ -126,4 +128,4 @@ const besoinsCultures = [
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
-]
+];

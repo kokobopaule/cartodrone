@@ -24,7 +24,7 @@ const formulaireContact = document.querySelector("#formulaire-contact");
 const champNom = document.querySelector("#nom");
 const confirmation = document.querySelector("#confirmation");
 const descriptionSuggestion = document.querySelector("#description-suggestion");
-
+const boutonsSuggestions = document.querySelectorAll(".gestion") 
 // ===== Page d'acceuil =====
 document.getElementById("logo").style.color= "#f5f5f5";
 
@@ -38,17 +38,19 @@ document.getElementById("logo").style.color= "#f5f5f5";
 function afficherSuggestion(evenement){
     descriptionSuggestion.textContent = evenement.currentTarget.dataset.description ;
 
-}
+};
 
 boutonsSuggestions.forEach((bouton) =>{
+    
     bouton.addEventListener ( "mouseover" , afficherSuggestion);
     bouton.addEventListener ( "focus" , afficherSuggestion);
+    console.log(bouton);
 });
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
 formulaireContact.addEventListener("submit" , function( evenement){
    evenement.preventDefault();
    let nom = champNom.value.trim();
-   confirmation.textContent = ` Merci de nous avoir contacté  ${nom}! un expert vous répondra bientôt.`
+   confirmation.textContent = ` Merci de nous avoir contacté  ${nom}! un expert vous répondra bientôt.`;
    formulaireContact.reset();
-})
+});
