@@ -8,9 +8,9 @@ ce site sert à présenter de façon  synoptique et intéractive, la cartographi
 
 ## Liens
 
-- Site en ligne (GitHub Pages) :
+- Site en ligne (GitHub Pages) : https://kokobopaule.github.io/cartodrone/
 - Dépôt GitHub : https://github.com/kokobopaule/cartodrone.git
-- Maquette (Figma) : https://www.figma.com/design/52nlytyIaBdHWYs7hQgjTr/Sans-titre?node-id=0-1&p=f&t=LvMPJs9DtQwvt8ej-0
+- Maquette (Figma) : https://www.figma.com/design/52nlytyIaBdHWYs7hQgjTr/Sans-titre?node-id=1-17&p=f&t=LvMPJs9DtQwvt8ej-0
 
 ## Arborescence
 
@@ -40,13 +40,23 @@ cartodrone/
 
 ## Pages et fonctionnalités
 
-index.html : page d'acceuil présentant l'intérêt 
+- index.html : page d'acceuil présentant le projet et son intérêt 
+- cartographie.html : Explique comment la parcelle a été cartographiée avec un drone et un GPS: planification de la mission, collecte, traitement, carte obtenue et surface.
+- Fosse.html : Explique comment réaliser une fosse pédologique et décrit les horizons
+      observés (profondeur, couleur, texture, structure, racines), avec des photos,
+      des capsules vidéo.
+- analyse.html : Présente les analyses physico-chimiques des échantillons (pH, azote,
+      phosphore, potassium, matière organique…) : méthode, résultats, interprétation. 
+- recommandation.html : L'utilisateur choisit une culture. La page lui indique : si la culture peut réussir ou non dans les conditions actuelles du sol ;les quantités de chaque élément à ajouter (par hectare et pour la parcelle).      
+- a-propos.html : Présentation de l'auteur, le contexte du projet (formation, cours de pédologie),les partenaires du terrain, les sources de vos données et les crédits ; des images et des vidéos.
+- contact.html : Formulaire de contact 
 
 ## Choix techniques
 
 ### HTML
 
-*Balises sémantiques utilisées, accessibilité (textes alternatifs, labels, attributs `aria-*`…).*
+- Balises sémantiques utilisées : header , main , footer, section,
+- Accessibilité : aria label ,  aria-live
 
 ### CSS
 
