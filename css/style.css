@@ -173,7 +173,7 @@ justify-content: center;
 
 .analyseB{
   background-image: url("../images/labo.jpg");/* l'image en arrière plan*/
-  background-size: 100%;/* definit la taille de l'image en arrière plan*/
+  background-size: cover;/* definit la taille de l'image en arrière plan*/
 }
 .resultat{
   color: white;
@@ -187,7 +187,8 @@ gap: 5px;
 align-items: center;
 background-color: rgba(45, 54, 80, 0.897);
 box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
-}
+flex-wrap: wrap;/* définit si les éléments flexibles peuvent passer à la ligne sur plusieurs lignes*/
+} 
 .sug{
   color: white;
 }
@@ -197,7 +198,7 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 }
 .recomA{
   background-image: url("../images/recom.avif");/* l'image en arrière plan*/
-   background-size: 100%;/* definit la taille de l'image en arrière plan*/
+   background-size: cover;/* definit la taille de l'image en arrière plan*/
 }
 .recomB{
 display: flex;
@@ -211,7 +212,8 @@ justify-content: center;
   list-style: none;
   color: white;
   align-items: center;
-}
+  flex-wrap: wrap; /* définit si les éléments flexibles peuvent passer à la ligne sur plusieurs lignes*/
+} 
 
 .gestion{
   padding: 0.4rem 0.9rem;
@@ -260,7 +262,7 @@ justify-content: center;
 }
 .proB{
    background-image: url("../images/propos.avif");/* l'image en arrière plan*/
-   background-size: 100%;/* definit la taille de l'image en arrière plan*/
+   background-size: cover;/* definit la taille de l'image en arrière plan*/
 }.couleur{
   color: white;
 }
@@ -271,7 +273,7 @@ justify-content: center;
   margin-bottom: 0.25rem;
   font-weight: 600;
   background-image: url("../images/contact.avif");
-  background-size: 25% ; /* definit la taille de l'image en arrière plan*/
+  background-size: 25%; /* definit la taille de l'image en arrière plan*/
 }
 .contact input{
   padding: 0.4rem;
@@ -308,22 +310,3 @@ box-shadow: 2px 4px 8px black; /* sert à ajouter une ombre*/
 
 
 /* ===== RESPONSIVE ===== */
-@media(width <= 575px){
-body{flex-direction: column;}  
-.logo{flex-direction: column;}
-.fond1{flex-direction: column;}
-.logo2{flex-direction: column;}
-.fosseB{flex-direction: column;}
-.logo4{flex-direction: column;}
-.analyseB{flex-direction: column;}
-.logo5{flex-direction: column;}
-.recomA{flex-direction: column;}
-.logo6{flex-direction: column;}
-.proB{flex-direction: column;}
-.logo7{flex-direction: column;}
-.contact{flex-direction:column;}
-.logo3{flex-direction: column;}
-video,img{flex-direction: column;}
-footer{flex-direction: column;}
-
-}

@@ -4,21 +4,43 @@
 
 ## Description
 
-*En 2 ou 3 phrases : à quoi sert le site, pour qui.*
+ce site sert à présenter de façon  synoptique et intéractive, la cartographie d'un terrain et des propriétés du sol. Pour les élèves et agriculteurs en vue de savoir comment réalise une cartographie , une fosse pédologique et analyser un sol.
 
 ## Liens
 
 - Site en ligne (GitHub Pages) :
-- Dépôt GitHub :
-- Maquette (Figma) :
+- Dépôt GitHub : https://github.com/kokobopaule/cartodrone.git
+- Maquette (Figma) : https://www.figma.com/design/52nlytyIaBdHWYs7hQgjTr/Sans-titre?node-id=0-1&p=f&t=LvMPJs9DtQwvt8ej-0
 
 ## Arborescence
 
-*L'arbre des fichiers, avec une ligne d'explication par fichier.*
+```
+cartodrone/
+├── README.md                 ← cette consigne (à renommer en CONSIGNE.md avant le rendu)
+├── index.html                ← accueil : le projet et son intérêt
+├── pages/
+│   ├── cartographie.html     ← la cartographie par drone et GPS
+│   ├── fosse.html            ← la réalisation de la fosse pédologique
+│   ├── analyses.html         ← les analyses physico-chimiques du sol
+│   ├── recommandation.html   ← l'outil de recommandation de cultures
+│   ├── a-propos.html         ← vous, le contexte, les crédits
+│   └── contact.html          ← le formulaire de contact amélioré
+├── css/
+│   └── style.css             ← UNE feuille de style pour toutes les pages
+├── js/
+│   ├── script.js             ← UN script pour toutes les pages
+│   └── donnees.js            ← les données de l'outil : votre sol et les besoins des cultures
+├── images/                   ← vos photos et illustrations, optimisées
+├── videos/                   ← vos capsules vidéo, compressées
+└── docs/
+    ├── documentation-technique.md
+    ├── rapport-fosse.md
+    └── rapport-cartographie.md
+```
 
 ## Pages et fonctionnalités
 
-*Une ligne par page : ce qu'on y trouve, ce que le visiteur peut y faire.*
+index.html : page d'acceuil présentant l'intérêt 
 
 ## Choix techniques
 

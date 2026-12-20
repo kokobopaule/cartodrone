@@ -4,25 +4,35 @@
 
 ## La parcelle
 
-*Lieu, coordonnées GPS, date, météo, culture précédente, équipe.*
+Yamoussoukro, latitude:6,89° longitude: -5,22° précision: 5,00m, 12/12/2026, météo, culture précédente, equipe: A2(6 personnes), B2(6 personnes) .
 
 ## Matériel utilisé
 
-*La liste du matériel, pour creuser, observer, mesurer et prélever.*
+La liste du matériel:
+- pour creuser(pioche, daba, pelle)
+- mesurer(mètre) 
+- prélever(truelle)
 
 ## Réalisation de la fosse
 
-*Choix de l'emplacement, méthode, dimensions (longueur × largeur × profondeur), volume de terre extrait avec le calcul détaillé, sécurité.*
+- Choix de l'emplacement: prêt d'un arbre, 
+- Méthode: delimitation en carré avec des piquets, 
+- Dimensions : 1m × 1m × 1m20,
 
 ## Description des horizons
 
 | Horizon | Profondeur (cm) | Couleur | Texture | Structure | Racines | Observations |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+|AP |0-7/9 |5/1 10R(orange rougéâtre)|  | | | |
+|A1 ou A2|7-9 35/36|4/1 1OR(orange rougéâtre)||||
+|AB|35-36/58|7,5 YR(jaune rougéâtre)||||
+|B|58 110/120|4/6 5YR(jaune rougéâtre)|||
+|BG||5/8 5YR(jaune rougéâtre)||||
 
 ## Prélèvement des échantillons
 
-*Où, à quelle profondeur, combien, comment ils ont été conditionnés et analysés.*
+- Où : a chaque horizons, 
+- comment ils ont été conditionnés : dans des papiers à l'air libre
 
 ## Résultats des analyses physico-chimiques
 
@@ -49,4 +59,4 @@
 
 ## Sources
 
-*Cours, fiches techniques, sites consultés.*
+- sites : yamoussoukro , digital farming school
